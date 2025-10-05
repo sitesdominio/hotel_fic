@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Login</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: Arial, sans-serif;
+            background: url('hero-3_11zon.webp') no-repeat center center fixed;
+            background-size: cover;
+        }
+        
+        .container {
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            backdrop-filter: blur(3px);
+            -webkit-backdrop-filter: blur(5px);
+        }
+
+        form {
+            background: rgba(255, 255, 255, 0.14); /* leve fundo branco transparente */
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border-radius: 12px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.592);
+            padding: 40px;
+            width: 300px;
+            color: #fff;
+            display: flex;
+            flex-direction: column;
+        }
+
+        h1 {
+            margin-bottom: 50px;
+            font-size: 2rem;
+            text-align: center;
+            text-shadow: black 1px 1px 2px;
+        }
+
+        label {
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        input {
+            margin-bottom: 20px;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+            background-color: rgba(255,255,255,0.2);
+            color: #fff;
+        }
+
+        input::placeholder {
+            color: #ddd;
+        }
+
+        button {
+            padding: 10px;
+            border: none;
+            border-radius: 6px;
+            background-color: rgba(0, 123, 255, 0.8);
+            color: white;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: rgba(0, 123, 255, 1);
+        }
+        .volte {
+            text-align: center;
+            color: #ffffff;
+            font-size: 2rem;
+            text-decoration: none;
+            text-shadow: black 1px 1px 2px;
+            margin-top: -350px;
+            margin-left: -540px;
+            float: left;
+        }
+.back {
+    background-color: #43434391;
+    height: 730px;
+}
+        @media (max-width: 600px) {
+            form {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section class="back">
+    <div class="container">
+        <h2><a class="volte" href="index.html">back</a></h2>
+        <form method="post" action="processa_login.php">
+            <h1>Cadastro</h1>
+            <label for="username">Usuário:</label>
+            <input type="text" name="username" id="username" placeholder="Digite seu usuário" required>
+
+            <label for="password">Senha:</label>
+            <input type="password" name="password" id="password" placeholder="Digite sua senha" required>
+
+            <button type="submit">Entrar</button>
+        </form>
+    </div>
+    </section>
+</body>
+</html>

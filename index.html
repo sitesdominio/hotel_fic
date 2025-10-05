@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <title>Hotel Jacuri - Sua estadia perfeita na Serra Gaúcha</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h2><i class="fas fa-hotel"></i> Hotel Jacuri</h2>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="log.html">Administrar</a></li>
+                <li><a href="#quartos">Quartos</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="transition"></div>
+        <section id="home" class="hero">
+            <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+            <div class="hero-content">
+                <h1>Bem-vindo ao Hotel Jacuri</h1>
+                <p>Desfrute da hospitalidade gaúcha no coração da Serra</p>
+                <a href="#reservas" class="cta-button">Faça sua Reserva</a>
+            </div>
+        </section>
+        </div>
+
+        <section id="quartos" class="quartos">
+            <div class="container">
+                <h2>Nossos Quartos</h2>
+                <div class="quartos-grid">
+                    <div class="quarto-card">
+                        <div class="carousel" data-carousel="1">
+                            <div class="carousel-images" id="carousel-images-1">
+                                <img src="101.jpg" alt="Quarto Standard - Vista 1">
+                                <img src="coz101.jpg" alt="Quarto Standard - Vista 2">
+                                <img src="banheiro101.jpg" alt="Quarto Standard - Vista 3">
+                            </div>
+                            <div class="controls">
+                                <button class="control-btn prev-btn" onclick="prevImage(1)">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="control-btn next-btn" onclick="nextImage(1)">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                            <div class="carousel-indicators">
+                                <span class="indicator active" onclick="currentImage(1, 1)"></span>
+                                <span class="indicator" onclick="currentImage(1, 2)"></span>
+                                <span class="indicator" onclick="currentImage(1, 3)"></span>
+                            </div>
+                        </div>
+                        <div class="quarto-info">
+                            <h3>Quarto Standard - 101</h3>
+                            <p>Quarto confortável com vista para a cidade, cama de casal e banheiro privativo.</p>
+                            <span class="preco">R$ 180/noite</span>
+                        </div>
+                    </div>
+
+                    <div class="quarto-card">
+                        <div class="carousel" data-carousel="2">
+                            <div class="carousel-images" id="carousel-images-2">
+                                <img src="102.jpg" alt="Quarto Deluxe - Vista 1">
+                                <img src="coz102.webp" alt="Quarto Deluxe - Vista 2">
+                                <img src="banheiro102.jpg" alt="Quarto Deluxe - Vista 3">
+                            </div>
+                            <div class="controls">
+                                <button class="control-btn prev-btn" onclick="prevImage(2)">
+                                    <i class="fas fa-chevron-left"></i>
+                                </button>
+                                <button class="control-btn next-btn" onclick="nextImage(2)">
+                                    <i class="fas fa-chevron-right"></i>
+                                </button>
+                            </div>
+                            <div class="carousel-indicators">
+                                <span class="indicator active" onclick="currentImage(2, 1)"></span>
+                                <span class="indicator" onclick="currentImage(2, 2)"></span>
+                                <span class="indicator" onclick="currentImage(2, 3)"></span>
+                            </div>
+                        </div>
+                        <div class="quarto-info">
+                            <h3>Quarto Deluxe - 102</h3>
+                            <p>Quarto espaçoso com varanda, vista para as montanhas e amenities premium.</p>
+                            <span class="preco">R$ 250/noite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="servicos">
+            <div class="container">
+                <h2>Nossos Serviços</h2>
+                <div class="servicos-grid">
+                    <div class="servico">
+                        <h3><i class="fas fa-utensils"></i> Restaurante</h3>
+                        <p>Culinária regional com ingredientes locais</p>
+                    </div>
+                    <div class="servico">
+                        <h3><i class="fas fa-car"></i> Estacionamento</h3>
+                        <p>Estacionamento gratuito para hóspedes</p>
+                    </div>
+                    <div class="servico">
+                        <h3><i class="fas fa-wifi"></i> Wi-Fi</h3>
+                        <p>Internet gratuita em todas as áreas</p>
+                    </div>
+                    <div class="servico">
+                        <h3><i class="fas fa-concierge-bell"></i> Concierge</h3>
+                        <p>Dicas e reservas para passeios locais</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservas" class="reservas">
+            <div class="container">
+                <h2>Faça sua Reserva</h2>
+
+                <div class="form-container">
+                    <form action="reservar.php" method="post">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="checkin">Check-in:</label>
+                                <input type="date" id="checkin" name="checkin" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="checkout">Check-out:</label>
+                                <input type="date" id="checkout" name="checkout" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="quarto">Escolha o Quarto:</label>
+                            <select id="quarto" name="quarto" required>
+                                <option value="">Selecione um quarto</option>
+                                <option value="101">Quarto Standard - 101 (R$ 180/noite)</option>
+                                <option value="102">Quarto Deluxe - 102 (R$ 250/noite)</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Reservar Agora</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="contato">
+            <div class="container">
+                <h2>Contato</h2>
+                <div class="contato-info">
+                    <div class="info-item">
+                        <h3><i class="fas fa-map-marker-alt"></i> Endereço</h3>
+                        <p>Rua das Hortênsias, 123<br>Canela - RS, 95680-000</p>
+                    </div>
+                    <div class="info-item">
+                        <h3><i class="fas fa-phone"></i> Telefone</h3>
+                        <p>(54) 3282-1234</p>
+                    </div>
+                    <div class="info-item">
+                        <h3><i class="fas fa-envelope"></i> Email</h3>
+                        <p>contato@hotelcanela.com.br</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Hotel Jacuri. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

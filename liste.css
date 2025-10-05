@@ -1,0 +1,156 @@
+ body {
+     font-family: Arial, sans-serif;
+     margin: 40px 20px;
+     background-color: #c1ccd6;
+ }
+header {
+  background: #2c3e50;
+  color: white;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-left: -20px;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 8px 8px;
+}
+
+.logo h2 {
+  color: #e74c3c;
+  font-size: 2.2em;
+  font-family: "Montserrat", sans-serif;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  font-size: 1.1rem;
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #e74c3c;
+}
+h2{
+    font-size: 2em;
+}
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 20px;
+    background-color: #e3e0e0;
+}
+
+ th,
+ td {
+     border: 1px solid #b4b4b4;
+     padding: 8px;
+     text-align: center;
+ }
+
+ th {
+     background-color: #ffffff;
+ }
+
+ form {
+     margin-top: 30px;
+     background: #f9f9f9;
+     padding: 20px;
+     border-radius: 5px;
+ }
+
+ .form-group {
+     margin-bottom: 15px;
+ }
+
+ label {
+     display: block;
+     margin-bottom: 5px;
+     font-weight: bold;
+ }
+
+ input,
+ select {
+     width: 100%;
+     padding: 8px;
+     border: 1px solid #ddd;
+     border-radius: 4px;
+ }
+
+ button {
+     background: #007cba;
+     color: white;
+     padding: 10px 20px;
+     border: none;
+     border-radius: 4px;
+     cursor: pointer;
+ }
+
+ button:hover {
+     background: #005a87;
+ }
+
+
+ .btn-small {
+     padding: 5px 10px;
+     margin: 2px;
+     text-decoration: none;
+     border-radius: 3px;
+     font-size: 12px;
+ }
+.btn-smalli {
+     padding: 5px 10px;
+     margin: 2px;
+     text-decoration: none;
+     border-radius: 3px;
+     font-size: 30px;
+ }
+ .btn-edit {
+     background: #28a745;
+     color: white;
+ }
+
+ .btn-delete {
+     background: #dc3545;
+     color: white;
+ }
+
+ .btn-back {
+     background: #6c757d;
+     color: rgb(255, 254, 254);
+ }
+
+ .btn-backe {
+     background: #6c757d00;
+     color: rgb(244, 58, 58);
+     text-decoration: none;
+ }
+ .navigation {
+    margin-top: 20px;
+   font-size: 3em;
+   color: #2c75b6;
+   float:right
+ }
+
+ .navigation a {
+     padding: 10px 15px;
+     border-radius: 4px;
+ }
+
+ .navigation a:hover {
+     background: #005a8700;
+ }
